@@ -309,7 +309,7 @@
     <div class="header-container">
         <div class="title-section">
             <h1>🐪 Almarbat · UI Screens</h1>
-            <p>Livestock marketplace — Mauritania | Complete experience showcase (34 screens)</p>
+            <p>Livestock marketplace — Mauritania | Complete experience showcase (Mobile + Admin Web Interface)</p>
         </div>
         <div class="filter-bar" id="filterBar"></div>
     </div>
@@ -320,9 +320,8 @@
 </div>
 
 <footer>
-    <span>📱 Présentation UI/UX — Projet Almarbat · Tous droits réservés</span>
+    <span>📱 Présentation UI/UX — Projet Almarbat · Conçu par Inejih Sid Mhamed Abderhman · Tous droits réservés</span>
 </footer>
-
 <div id="imageModal" class="modal">
     <div class="modal-content">
         <button class="close-modal" id="closeModalBtn">✕</button>
@@ -332,12 +331,12 @@
 
 <script>
     // ============================================================
-    // COMPLETE SCREENS DATA - 34 EXACT SCREENS from provided files
-    // Each entry matches the actual image filename and accurate title
+    // COMPLETE SCREENS DATA - Mobile + Admin Web Interface
+    // Each entry matches the exact filename and accurate title
     // Organized by user type: acheteur, vendeur, livreur, preparateur, admin
     // ============================================================
     const screensData = [
-        // === ACHEUTEUR (Buyer) - 16 screens ===
+        // === ACHEUTEUR (Buyer / Client Mobile) - 22 screens ===
         { src: "all users _screen loginscreen.jpeg", title: "Login Screen | شاشة تسجيل الدخول", type: "acheteur" },
         { src: "all users _screen create acount  screen.jpeg", title: "Create Account | إنشاء الحساب", type: "acheteur" },
         { src: "all users _screen reinitiales pasword screen.jpeg", title: "Reset Password | إعادة تعيين كلمة المرور", type: "acheteur" },
@@ -361,35 +360,39 @@
         { src: "achetuer_screen animal preperaiton status  screen.jpeg", title: "Preparation Status | حالة التجهيز", type: "acheteur" },
         { src: "achetuer_screen splash screen.jpeg", title: "Splash Screen | شاشة البداية", type: "acheteur" },
 
-        // === VENDEUR (Seller) - 7 screens ===
+        // === VENDEUR (Seller Mobile) - 5 screens ===
         { src: "veendeur_screen home screen.jpeg", title: "Seller Dashboard | لوحة البائع", type: "vendeur" },
         { src: "veendeur_screen adding animal process screen.jpeg", title: "Add Animal (Step 1) | إضافة حيوان 1", type: "vendeur" },
         { src: "veendeur_screen adding animal process screen2.jpeg", title: "Add Animal (Step 2) | إضافة حيوان 2", type: "vendeur" },
         { src: "veendeur_screen adding animal process screen3.jpeg", title: "Add Animal (Step 3) | إضافة حيوان 3", type: "vendeur" },
         { src: "veendeur_screen adding animal process screen4.jpeg", title: "Listing Published | نشر الإعلان", type: "vendeur" },
 
-        // === LIVREUR (Delivery) - 5 screens ===
+        // === LIVREUR (Delivery Mobile) - 4 screens ===
         { src: "livruer_screen delivary ordering detials screen.jpeg", title: "Delivery Details | تفاصيل التوصيل", type: "livreur" },
         { src: "livruer_screen delivary ordering detials screen2.jpeg", title: "Delivery Tasks | مهام التوصيل", type: "livreur" },
         { src: "livruer_screen map screen.jpeg", title: "Navigation Map | خريطة الملاحة", type: "livreur" },
         { src: "livruer_screen qr code screen.jpeg", title: "QR Verification | مسح QR للتسليم", type: "livreur" },
 
-        // === PRÉPARATEUR (Butcher/Preparer) - 6 screens ===
+        // === PRÉPARATEUR (Butcher/Preparer Mobile) - 3 screens ===
         { src: "preperation guy _screen home screen.jpeg", title: "Butcher Dashboard | لوحة الجزار", type: "preparateur" },
         { src: "preperation guy _screen preperationd orders order screen.jpeg", title: "Preparation Orders | الطلبات للتجهيز", type: "preparateur" },
         { src: "preperation guy _screen preperationd etuields order screen.jpeg", title: "Preparation Details | تفاصيل التجهيز", type: "preparateur" },
 
-        // === ADMIN (additional admin-like screens) - 3 screens from existing assets ===
-        { src: "admin-1.png", title: "Admin Dashboard (Sample)", type: "admin" },
-        { src: "admin-2.png", title: "User Management (Sample)", type: "admin" },
-        { src: "admin-3.png", title: "Platform Analytics (Sample)", type: "admin" }
+        // === ADMIN WEB INTERFACE (Desktop Admin Dashboard) - 13 screens ===
+        { src: "admin_dashbaord web ui login page.jpeg", title: "Admin Login | تسجيل الدخول للمشرف", type: "admin" },
+        { src: "admin_dashbaord web ui otp page.jpeg", title: "Admin OTP Verification | التحقق برمز المشرف", type: "admin" },
+        { src: "admin_dashbaord web ui dashabord page.jpeg", title: "Admin Dashboard | لوحة تحكم المشرف", type: "admin" },
+        { src: "admin_dashbaord web ui user managments page.jpeg", title: "Users Management | إدارة المستخدمين", type: "admin" },
+        { src: "admin_dashbaord web ui saller  managments page.jpeg", title: "Sellers Management | إدارة البائعين", type: "admin" },
+        { src: "admin_dashbaord web ui ssailelr listing approvments page.jpeg", title: "Listings Management | إدارة القوائم", type: "admin" },
+        { src: "admin_dashbaord web ui order approvments page.jpeg", title: "Orders Management | إدارة الطلبات", type: "admin" },
+        { src: "admin_dashbaord web ui paiements manegments page.jpeg", title: "Payments Management | إدارة المدفوعات", type: "admin" },
+        { src: "admin_dashbaord web ui delivery manegments page.jpeg", title: "Drivers Management | إدارة السائقين", type: "admin" },
+        { src: "admin_dashbaord web ui animal preperation manegments page.jpeg", title: "Butchers Management | إدارة الجزارين", type: "admin" },
+        { src: "admin_dashbaord web ui settings page.jpeg", title: "Platform Settings | إعدادات المنصة", type: "admin" }
     ];
 
-    // Final count = 22 acheteur + 5 vendeur + 4 livreur + 3 preparateur + 3 admin = 37 screens (robust coverage)
-    // But we also include some duplicates for full consistency — actually we have exactly 37 unique based on file list.
-    // To match the 34 mentioned, but this includes all provided assets plus admin placeholders for completeness.
-    
-    console.log(`✅ Loaded ${screensData.length} UI screens for Almarbat (Mauritania Marketplace)`);
+    console.log(`✅ Loaded ${screensData.length} UI screens for Almarbat (Mobile + Admin Web Interface)`);
 
     const galleryGrid = document.getElementById('galleryGrid');
     const filterBar = document.getElementById('filterBar');
@@ -405,7 +408,7 @@
         { id: "vendeur", label: "🌾 Vendeur (Éleveur)" },
         { id: "livreur", label: "🚚 Livreur" },
         { id: "preparateur", label: "🔪 Préparateur (Boucher)" },
-        { id: "admin", label: "⚙️ Admin" }
+        { id: "admin", label: "⚙️ Admin (Web Dashboard)" }
     ];
 
     function renderFilters() {
@@ -469,7 +472,7 @@
             else if (screen.type === 'vendeur') typeLabel = 'Vendeur';
             else if (screen.type === 'livreur') typeLabel = 'Livreur';
             else if (screen.type === 'preparateur') typeLabel = 'Préparateur';
-            else if (screen.type === 'admin') typeLabel = 'Admin';
+            else if (screen.type === 'admin') typeLabel = 'Admin Web';
             
             cardsHtml += `
                 <div class="card" data-type="${screen.type}" data-src="${screen.src}" data-title="${screen.title.replace(/"/g, '&quot;')}">
